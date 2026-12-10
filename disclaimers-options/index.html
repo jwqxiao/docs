@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disclaimers page options</title>
+<meta name="claude:search" content="Three alternative layouts for the disclaimers page of a printed research annual, shown as letter-size pages beside the current proof page. Each option lists its type sizes, leading and position in points so a designer can set it in InDesign. Looks like a printer's proof sheet with facing page mock-ups on a grey table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a proof sheet for picking one of three layouts
+   IDEA the printer's light table again, same as the main proof
+   PICTURE the four pages themselves at true letter proportions, set in points
+   COLOUR grey table, white pages, black ink, Leonis blue for marks
+   TYPE Inter for text, Inter Tight standing in for PP Neue Montreal, Geist Mono folios
+   LAYOUT short intro, then current + A, B, C in a row, each with its spec underneath */
+:root{color-scheme:light dark;--bg:light-dark(#e9e9ec,#141416);--panel:light-dark(#fff,#1d1d21);--ink:light-dark(#080a11,#ecedf2);--mute:light-dark(#5a5f6e,#9a9fae);--rule:light-dark(#d3d4da,#2c2d33);--blue:light-dark(#4657ea,#8c99ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1500px;margin:0 auto;padding:clamp(24px,3vw,48px) max(4vw,16px) 80px}
+h1{font:500 clamp(26px,3vw,36px)/1.1 "Inter Tight",Inter,sans-serif;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.lede{max-width:72ch;color:var(--mute);margin:0 0 28px}
+.lede b{color:var(--ink);font-weight:500}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 22px;align-items:start}
+.opt h2{font:600 15px/1.3 Inter,sans-serif;margin:14px 0 4px}
+.opt h2 span{color:var(--mute);font-weight:400}
+.opt>p{margin:0 0 8px;color:var(--mute);font-size:14px}
+.spec{margin:0;padding:0;list-style:none;font:12.5px/1.6 "Geist Mono",ui-monospace,monospace;color:var(--ink)}
+.spec li{border-top:1px solid var(--rule);padding:4px 0;display:flex;justify-content:space-between;gap:10px}
+.spec li span:first-child{color:var(--mute);font-family:Inter,sans-serif;font-size:13px}
+.opt.cur .page{opacity:.92}
+.tag{display:inline-block;font-size:12px;color:var(--blue);border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:2px}
+
+/* Each page is drawn at 612 × 792 px (1px = 1pt) and scaled to fit */
+.page{position:relative;aspect-ratio:612/792;background:#fff;color:#0b0c10;box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 24px rgba(0,0,0,.1);overflow:hidden}
+.in{--p:1px;position:absolute;left:0;top:0;width:612px;height:792px;transform-origin:0 0;transform:scale(var(--s,.5));font-family:Inter,sans-serif;font-feature-settings:"ss01" 0}
+.in p{margin:0}
+.folio{position:absolute;left:calc(44*var(--p));bottom:calc(30*var(--p));font:calc(7*var(--p))/1 "Geist Mono",monospace;letter-spacing:.08em;color:#777}.folio b{font-weight:400;margin-right:calc(18*var(--p))}
+.disp{font-family:"Inter Tight",Inter,sans-serif;font-weight:400;letter-spacing:-.025em;margin:0;color:#0b0c10}
+
+/* Current (page 6 of the proof) */
+.cur .in .disp{position:absolute;left:calc(44*var(--p));top:calc(56*var(--p));font-size:calc(48*var(--p));line-height:1}
+.cur .in .txt{position:absolute;left:calc(44*var(--p));right:calc(68*var(--p));top:calc(174*var(--p));font-size:calc(10*var(--p));line-height:calc(16*var(--p))}
+.cur .in .txt p+p{margin-top:calc(8*var(--p))}
+
+/* A: colophon block at the foot, after the 2025 book */
+.a .in .foot{position:absolute;left:calc(44*var(--p));width:calc(372*var(--p));bottom:calc(66*var(--p))}
+.a .in .lab{font:calc(7*var(--p))/1 "Geist Mono",monospace;letter-spacing:.12em;color:#0b0c10}
+.a .in .hr{border-top:calc(.5*var(--p)) solid #0b0c10;margin:calc(7*var(--p)) 0 calc(10*var(--p))}
+.a .in .txt{font-size:calc(7.5*var(--p));line-height:calc(11*var(--p));color:#3d3f46}
+.a .in .txt p+p{margin-top:calc(5.5*var(--p))}
+
+/* B: smaller title, two columns */
+.b .in .disp{position:absolute;left:calc(44*var(--p));top:calc(56*var(--p));font-size:calc(28*var(--p));line-height:calc(32*var(--p))}
+.b .in .hr{position:absolute;left:calc(44*var(--p));right:calc(44*var(--p));top:calc(112*var(--p));border-top:calc(.5*var(--p)) solid #0b0c10}
+.b .in .txt{position:absolute;left:calc(44*var(--p));right:calc(44*var(--p));top:calc(128*var(--p));columns:2;column-gap:calc(20*var(--p));font-size:calc(8.5*var(--p));line-height:calc(13*var(--p))}
+.b .in .txt p+p{margin-top:calc(6.5*var(--p))}
+
+/* C: book grid — title in the side-note column, text in the 368pt column */
+.c .in .disp{position:absolute;left:calc(44*var(--p));top:calc(174*var(--p));font-size:calc(18*var(--p));line-height:calc(22*var(--p));font-weight:500;letter-spacing:-.01em}
+.c .in .txt{position:absolute;left:calc(200*var(--p));width:calc(368*var(--p));top:calc(178*var(--p));font-size:calc(9*var(--p));line-height:calc(14*var(--p))}
+.c .in .txt p+p{margin-top:calc(7*var(--p))}
+.c .in .lead{position:absolute;left:calc(44*var(--p));right:calc(44*var(--p));top:calc(56*var(--p));border-top:calc(.5*var(--p)) solid #0b0c10}
+.note{margin-top:32px;max-width:78ch;color:var(--mute);font-size:14px}
+</style></head><body>
+<div class="wrap">
+  <h1>Disclaimers page (page 6): three smaller options</h1>
+  <p class="lede">The current page sets the disclaimer at <b>10/16</b>, the same as the essays, under a <b>48pt</b> title, so it reads as a chapter. The 2025 annual treated it as fine print: a small <b>DISCLAIMERS</b> label over a compact block, sharing its page with the front matter. Each option keeps the copy word for word and drops the text to <b>7.5–9pt</b>. Pages are drawn to scale in points.</p>
+
+  <div class="row" id="row"></div>
+
+  <p class="note">Inter Tight stands in for PP Neue Montreal on this sheet, so titles will set a little differently in InDesign. The 368pt column in option C is the book's text column; its left edge at x = 200pt is my estimate from the proof and should be matched to the master page.</p>
+</div>
+
+<script>
+{
+const T = [
+`This document is provided for informational purposes only and should not be construed as investment advice, a recommendation, or an offer to buy or sell any security, instrument, or strategy. Nothing herein should be relied upon as financial, legal, accounting, or tax guidance.`,
+`The content reflects information available to Leonis Capital (together with its affiliates, “Leonis”) at the time of publication, including third-party sources believed to be reliable and the author’s own analysis. While efforts have been made to ensure accuracy and completeness, Leonis does not guarantee that the information is correct, complete, or current. All views and opinions are subject to change without notice, and neither Leonis nor the author(s) accepts liability for errors, omissions, or reliance placed on this material.`,
+`This document may include forward-looking statements, projections, or illustrative examples. Such statements are inherently uncertain, depend on assumptions, and are subject to factors beyond Leonis’ control. Actual results may differ materially from those anticipated. Past performance is not a reliable indicator of future returns, and investing always involves risk, including the potential loss of principal. Different types of investments involve varying degrees of risk, and there can be no assurance that the future performance of any specific investment, strategy, company, or product referenced, directly or indirectly, will be profitable, equal any indicated performance level, or be suitable for any particular portfolio.`,
+`Leonis Capital is an Exempt Reporting Adviser (“ERA”) under the Investment Advisers Act of 1940 and applicable state regulations. ERA status does not imply a particular level of skill or expertise, nor does it represent endorsement by any regulatory authority. This material is intended for a general audience and does not account for the objectives, financial situation, or constraints of any individual, nor does it establish an advisory relationship with Leonis.`,
+`Leonis, its affiliates, and its clients may hold, increase, reduce, or dispose of positions in companies or securities mentioned, independent of any views expressed herein.`
+];
+const body = `<div class="txt">${T.map(t => `<p>${t}</p>`).join('')}</div>`;
+const folio = `<div class="folio"><b>6</b>RESEARCH ANNUAL 2026</div>`;
+const O = [
+  {k:'cur', name:'Current', sub:'proof v3, page 6', d:'For reference. A chapter-style title and body-size text leave the page looking as loud as an essay opener.',
+   html:`<h3 class="disp">Disclaimers</h3>${body}`,
+   s:[['Title','48pt'],['Text','Inter 10/16'],['Measure','500pt'],['Paragraph space','8pt']]},
+  {k:'a', name:'A · Fine print at the foot', sub:'closest to 2025', d:'The 2025 treatment: a small mono label and rule, the text as one quiet block that sits on the bottom margin. The top of the page stays empty, like a copyright page.',
+   html:`<div class="foot"><div class="lab">DISCLAIMERS</div><div class="hr"></div>${body}</div>`,
+   s:[['Label','Geist Mono 7pt, +120 tracking'],['Text','Inter 7.5/11, 75% black'],['Measure','372pt'],['Paragraph space','5.5pt'],['Position','bottom-aligned to the text area']]},
+  {k:'b', name:'B · Two columns', sub:'reads as a legal page', d:'A smaller title over a hairline, the text in two columns across the full width. Everything fits in the top half, with clear space below.',
+   html:`<h3 class="disp">Disclaimers</h3><div class="hr"></div>${body}`,
+   s:[['Title','PP Neue Montreal 28/32'],['Text','Inter 8.5/13'],['Columns','2 × 252pt, 20pt gutter'],['Paragraph space','6.5pt']]},
+  {k:'c', name:'C · On the book grid', sub:'matches the essays', d:'The title sits in the side-note column at the H3 size, the text in the 368pt column a step below body size, so the page lines up with every essay page.',
+   html:`<div class="lead"></div><h3 class="disp">Disclaimers</h3>${body}`,
+   s:[['Title','PP Neue Montreal Medium 18/22 (the H3 style)'],['Text','Inter 9/14'],['Measure','368pt, the text column'],['Paragraph space','7pt']]}
+];
+const row = document.getElementById('row');
+row.innerHTML = O.map(o => `
+  <section class="opt ${o.k}">
+    <div class="page"><div class="in">${o.html}${folio}</div></div>
+    <h2>${o.name} <span>· ${o.sub}</span></h2>
+    <p>${o.d}</p>
+    <ul class="spec">${o.s.map(([a,b]) => `<li><span>${a}</span><span>${b}</span></li>`).join('')}</ul>
+  </section>`).join('');
+const fit = new ResizeObserver(es => { for (const e of es) e.target.style.setProperty('--s', e.contentRect.width / 612); });
+row.querySelectorAll('.page').forEach(p => fit.observe(p));
+}
+</script>
+</body></html>
