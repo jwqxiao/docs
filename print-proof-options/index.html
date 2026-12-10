@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Closing pages and mirrored grid</title>
+<meta name="claude:search" content="Proof sheet with two layout questions for a printed research annual: three ways to close the book between the last essay page and the back cover, and a before-and-after view of right-hand pages with the side-note column moved to the outer edge. Pages are shown as facing spreads at letter proportions on a grey table, with specs in points.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a proof sheet for two layout decisions
+   IDEA the printer's light table: real spreads, read in page order
+   PICTURE the last pages of the book as spreads, and before/after spreads of the grid
+   COLOUR grey table, white pages, black ink, Leonis blue for marks
+   TYPE Inter, Inter Tight standing in for PP Neue Montreal, Geist Mono folios
+   LAYOUT section links; closing options A–C as page sequences; then the grid with a Current/Mirrored switch */
+:root{color-scheme:light dark;--bg:light-dark(#e9e9ec,#141416);--panel:light-dark(#fff,#1d1d21);--ink:light-dark(#080a11,#ecedf2);--mute:light-dark(#5a5f6e,#9a9fae);--rule:light-dark(#d3d4da,#2c2d33);--blue:light-dark(#4657ea,#8c99ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:24px}
+.wrap{max-width:1400px;margin:0 auto;padding:clamp(24px,3vw,48px) max(4vw,16px) 80px}
+h1{font:500 clamp(26px,3vw,36px)/1.1 "Inter Tight",Inter,sans-serif;margin:0 0 12px;letter-spacing:-.01em}
+h2{font:500 clamp(22px,2.4vw,28px)/1.15 "Inter Tight",Inter,sans-serif;margin:56px 0 8px;letter-spacing:-.01em}
+h3{font:600 16px/1.3 Inter,sans-serif;margin:0 0 4px}
+h3 span{color:var(--mute);font-weight:400}
+p{margin:0 0 10px;max-width:78ch}
+.mute{color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 8px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.opt{margin-top:36px;padding-top:20px;border-top:1px solid var(--rule)}
+.seq{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,2fr) minmax(0,1fr);gap:18px;align-items:start;margin-top:14px}
+.cap{font:12.5px/1.4 "Geist Mono",ui-monospace,monospace;color:var(--mute);margin-top:6px;text-align:center}
+.cap b{color:var(--blue);font-weight:400}
+.spread{display:flex;box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 24px rgba(0,0,0,.1);background:#fff}
+.single{width:100%}
+.page{position:relative;flex:1 1 0;aspect-ratio:612/792;background:#fff;overflow:hidden}
+.single .page{box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 24px rgba(0,0,0,.1)}
+.page+.page{border-left:1px solid #e4e4e8}
+.page img{display:block;width:100%;height:100%}
+.page.new{outline:3px solid var(--blue);outline-offset:-3px}
+.in{position:absolute;left:0;top:0;width:612px;height:792px;transform-origin:0 0;transform:scale(var(--s,.3));color:#0b0c10;font-family:Inter,sans-serif}
+.folio{position:absolute;bottom:30px;font:7px/1 "Geist Mono",monospace;letter-spacing:.08em;color:#777}
+.folio.l{left:44px}.folio.l b{font-weight:400;margin-right:18px}
+.colo{position:absolute;left:44px;bottom:66px;width:240px}
+.colo img{width:52px;display:block;margin-bottom:18px}
+.colo dl{margin:0;display:grid;grid-template-columns:64px 1fr;gap:4px 10px;font-size:7.5px;line-height:11px}
+.colo dt{font-family:"Geist Mono",monospace;letter-spacing:.06em;color:#777;font-size:6.5px}
+.colo dd{margin:0}
+.notes h4{position:absolute;left:44px;top:56px;margin:0;font:500 18px/22px "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
+.dots{position:absolute;left:44px;top:100px;width:504px;height:640px;background:radial-gradient(circle,#a3a8b4 1px,transparent 1.3px) 0 0/14px 14px}
+.spec{margin:10px 0 0;padding:0;list-style:none;font-size:14px;max-width:720px}
+.spec li{border-top:1px solid var(--rule);padding:6px 0;display:grid;grid-template-columns:180px 1fr;gap:12px}
+.spec li span:first-child{color:var(--mute)}
+.pick{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden;margin:14px 0 4px;background:var(--panel)}
+.pick button{font:inherit;font-size:14px;color:var(--ink);background:none;border:0;padding:9px 16px;min-height:44px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--blue);color:#fff}
+.pick button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.grid2{display:grid;gap:30px;margin-top:14px}
+.grid2 .spread{max-width:1100px;margin:0 auto;width:100%}
+@media(max-width:760px){.seq{grid-template-columns:1fr}.seq>div:last-child{max-width:50%;margin:0 auto}.spec li{grid-template-columns:1fr;gap:0}}
+</style></head><body>
+<div class="wrap">
+  <h1>Research Annual 2026: closing pages and the side-note column</h1>
+  <nav class="links"><a href="#ending">1. Ending before the back cover</a><a href="#grid">2. Side notes on the outer edge</a></nav>
+
+  <section id="ending">
+    <h2>1. Three ways to end the book</h2>
+    <p>The Predictions essay ends on page 131. Page 132 is a blank white page, page 133 repeats the dotted pattern from page 2, and page 134 is the back cover. In print, the reader turns from the last paragraph onto an empty spread with no signal that the book has ended. Each option below fills page 132 and keeps the dotted page 133. The book stays at 134 pages. Changed pages are outlined in blue.</p>
+    <div id="opts"></div>
+  </section>
+
+  <section id="grid">
+    <h2>2. Side notes on the outer edge of every page</h2>
+    <p>Today every page puts the side-note column on the left. On left-hand pages that is the outer edge, but on right-hand pages it sits in the gutter, so the notes on facing pages crowd the spine. Mirroring the master page for right-hand pages puts the column on the outside of every spread.</p>
+    <ul class="spec">
+      <li><span>Left pages (even)</span><span>No change: side notes 44–158pt, text column 180–548pt</span></li>
+      <li><span>Right pages (odd), now</span><span>Side notes 64–178pt, text column 200–568pt</span></li>
+      <li><span>Right pages (odd), mirrored</span><span>Text column 64–432pt, side notes 454–568pt</span></li>
+      <li><span>Wide exhibits and tables</span><span>No change: they already span 64–568pt</span></li>
+      <li><span>Folios</span><span>No change: already on the outer corners</span></li>
+    </ul>
+    <p class="mute" style="margin-top:12px">These spreads are mock-ups made by moving the text column and notes in the current page images. The real fix is in InDesign: give the right-hand master the mirrored columns and reflow. Line breaks will not change, because the column keeps its 368pt width.</p>
+    <div class="pick" role="group" aria-label="Show layout">
+      <button id="bCur" aria-pressed="false">Current</button>
+      <button id="bMir" aria-pressed="true">Mirrored</button>
+    </div>
+    <div class="grid2" id="spreads"></div>
+  </section>
+</div>
+
+<script>
+{
+const img = (f, cls = '') => `<div class="page ${cls}"><img src="img/${f}.webp" alt="" loading="lazy" width="1224" height="1584"></div>`;
+const html = (inner, cls = '') => `<div class="page new ${cls}"><div class="in">${inner}</div></div>`;
+const p132folio = `<div class="folio l"><b>132</b>RESEARCH ANNUAL 2026</div>`;
+const O = [
+  {id:'a', name:'A · Mirror the front of the book', sub:'recommended',
+   d:'The front of the book opens with the dotted page (2) and a white page crossed by the diagonal line (4). Option A closes the book the same way in reverse: page 132 takes the line page, turned 180°, and the dotted page follows. The line hands off to the single diagonal on the back cover. No new copy is needed.',
+   p132: img('004r','new')},
+  {id:'b', name:'B · Colophon page', sub:'a quiet sign-off',
+   d:'Page 132 carries a small colophon at its foot: the Leonis mark, the title, the edition and the typefaces, set in Inter 7.5/11 like the fine print on page 6. It tells the reader that the book has ended without adding a design element. The details listed are all ones the book already prints. Authors or a web address could be added if you want them.',
+   p132: html(`<div class="colo"><img src="img/logo.webp" alt="Leonis Capital"><dl><dt>TITLE</dt><dd>Research Annual 2026</dd><dt>PUBLISHER</dt><dd>Leonis Capital</dd><dt>EDITION</dt><dd>December 2026</dd><dt>TYPE</dt><dd>PP Neue Montreal, Inter and Geist Mono</dd></dl></div>`)},
+  {id:'c', name:'C · Notes page', sub:'for readers who mark up the book',
+   d:'Page 132 becomes a notes page: the 18pt subhead "Notes" and a light dot grid filling the text area, picking up the dotted pattern of the next page. It suits readers who keep the annual on their desk, but it carries no folio and says nothing about the book itself.',
+   p132: html(`<div class="notes"><h4>Notes</h4><div class="dots"></div></div>`)}
+];
+document.getElementById('opts').innerHTML = O.map(o => `
+  <div class="opt" id="opt-${o.id}">
+    <h3>${o.name} <span>· ${o.sub}</span></h3>
+    <p class="mute">${o.d}</p>
+    <div class="seq">
+      <div><div class="spread">${img('130')}${img('131')}</div><div class="cap">pp. 130–131</div></div>
+      <div><div class="spread">${o.p132}${img('133')}</div><div class="cap"><b>p. 132</b> · p. 133</div></div>
+      <div><div class="single">${img('134')}</div><div class="cap">p. 134 back cover</div></div>
+    </div>
+  </div>`).join('');
+
+const S = [['016','017'],['040','041'],['130','131']];
+const box = document.getElementById('spreads');
+const render = mir => {
+  box.innerHTML = S.map(([l, r]) => `<div><div class="spread">${img(l)}${img(mir ? r + 'm' : r, mir ? 'new' : '')}</div><div class="cap">pp. ${+l}–${+r}${mir ? ' · <b>right page mirrored</b>' : ' · current'}</div></div>`).join('');
+  document.getElementById('bCur').setAttribute('aria-pressed', !mir);
+  document.getElementById('bMir').setAttribute('aria-pressed', mir);
+};
+document.getElementById('bCur').addEventListener('click', () => render(false));
+document.getElementById('bMir').addEventListener('click', () => render(true));
+render(true);
+
+const fit = new ResizeObserver(es => { for (const e of es) e.target.querySelector('.in')?.style.setProperty('--s', e.contentRect.width / 612); });
+document.querySelectorAll('#opts .page.new').forEach(p => p.querySelector('.in') && fit.observe(p));
+}
+</script>
+</body></html>
