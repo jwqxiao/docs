@@ -3,3 +3,6 @@ out/
 disc/*.png
 disc/*.ttf
 final/
+notes/*.png
+notes/*.ttf
+notes/_n.html

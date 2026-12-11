@@ -1,0 +1,1162 @@
+[
+ {
+  "essay": "Agent land grab",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "$1 billion round at a $10 billion valuation",
+    "pub": "Reuters",
+    "date": "",
+    "url": "https://www.reuters.com/technology/ai-agent-firm-instinct-raises-1-billion-latest-funding-round-2026-09-28/",
+    "line": 450,
+    "text": "Reuters, Instinct raises $1 billion at a $10 billion valuation."
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "still free for invite-only users",
+    "pub": "The Verge",
+    "date": "",
+    "url": "https://www.theverge.com/tech/1008254/instinct-agent-ai-hands-on-muse-dots",
+    "line": 450,
+    "text": "The Verge, hands-on with Instinct, Muse and Dots."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "Town raised $108 million",
+    "pub": "Tech Funding News",
+    "date": "",
+    "url": "https://techfundingnews.com/town-raises-108m-at-1b-valuation-as-ai-assistants-learn-to-work-across-teams",
+    "line": 452,
+    "text": "Tech Funding News, Town raises $108 million at a $1 billion valuation."
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "Viktor raised $75 million",
+    "pub": "Viktor",
+    "date": "",
+    "url": "https://viktor.com/blog/viktor-series-a",
+    "line": 452,
+    "text": "Viktor, Series A announcement."
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "Muse",
+    "pub": "Meta",
+    "date": "September 2026",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "line": 452,
+    "text": "Meta, introducing Muse, September 2026."
+   },
+   {
+    "n": 6,
+    "kind": "link",
+    "anchor": "Dots",
+    "pub": "OpenAI",
+    "date": "",
+    "url": "https://openai.com/index/introducing-dots/",
+    "line": 452,
+    "text": "OpenAI, introducing Dots."
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "Grok Bot",
+    "pub": "xAI",
+    "date": "",
+    "url": "https://x.ai/news/introducing-grok-bot",
+    "line": 452,
+    "text": "xAI, introducing Grok Bot."
+   },
+   {
+    "n": 8,
+    "kind": "link",
+    "anchor": "Claude Duet",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://claude.com/resources/articles/claude-duet",
+    "line": 452,
+    "text": "Anthropic, Claude Duet."
+   },
+   {
+    "n": 9,
+    "kind": "link",
+    "anchor": "one gigabyte of storage",
+    "pub": "PBS NewsHour",
+    "date": "",
+    "url": "https://www.pbs.org/newshour/nation/20-years-ago-people-thought-googles-gmail-launch-was-an-april-fools-day-joke",
+    "line": 462,
+    "text": "PBS NewsHour, on the 2004 launch of Gmail."
+   },
+   {
+    "n": 10,
+    "kind": "link",
+    "anchor": "4x as many tokens as chat, and multi-agent systems about 15x.",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+    "line": 466,
+    "text": "Anthropic, how we built our multi-agent research system."
+   },
+   {
+    "n": 11,
+    "kind": "link",
+    "anchor": "getting more expensive.",
+    "pub": "Nasdaq",
+    "date": "",
+    "url": "https://www.nasdaq.com/articles/meta-platforms-q2-earnings-call-highlights",
+    "line": 472,
+    "text": "Nasdaq, Meta Platforms Q2 earnings call highlights."
+   },
+   {
+    "n": 12,
+    "kind": "link",
+    "anchor": "inference spending working as customer acquisition",
+    "pub": "Andy Budd",
+    "date": "September 2026",
+    "url": "https://andybudd.com/archives/2026/09/tokens-are-the-new-customer-acquisition-cost",
+    "line": 472,
+    "text": "Andy Budd, “Tokens are the new customer acquisition cost,” September 2026."
+   },
+   {
+    "n": 13,
+    "kind": "link",
+    "anchor": "seven friends in ten days",
+    "pub": "Lenny's Newsletter",
+    "date": "",
+    "url": "https://www.lennysnewsletter.com/p/metas-head-of-product-naomi-gleit",
+    "line": 476,
+    "text": "Lenny’s Newsletter, interview with Meta’s head of product Naomi Gleit."
+   },
+   {
+    "n": 14,
+    "kind": "link",
+    "anchor": "2,000 messages",
+    "pub": "First Round Review",
+    "date": "",
+    "url": "https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/",
+    "line": 476,
+    "text": "First Round Review, Slack’s founder on its launch strategy."
+   },
+   {
+    "n": 15,
+    "kind": "link",
+    "anchor": "OpenClaw essay",
+    "pub": "Leonis Capital",
+    "date": "",
+    "url": "https://www.leoniscap.com/research/openclaw-(aka-clawdbot",
+    "line": 476,
+    "text": "Leonis Capital, OpenClaw (aka Clawdbot) and the AI agent moment."
+   },
+   {
+    "n": 16,
+    "kind": "link",
+    "anchor": "our research",
+    "pub": "Leonis Capital",
+    "date": "",
+    "url": "https://www.leoniscap.com/research/ai-agents-and-the-future-of-software",
+    "line": 484,
+    "text": "Leonis Capital, AI agents and the future of software."
+   },
+   {
+    "n": 17,
+    "kind": "link",
+    "anchor": "Trusted Person Network",
+    "pub": "Colossus",
+    "date": "",
+    "url": "https://colossus.com/episode/instinct-the-personal-agent/",
+    "line": 486,
+    "text": "Colossus, Instinct: the personal agent."
+   },
+   {
+    "n": 18,
+    "kind": "link",
+    "anchor": "Muse",
+    "pub": "Meta",
+    "date": "September 2026",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "line": 504,
+    "text": "Meta, introducing Muse, September 2026."
+   }
+  ]
+ },
+ {
+  "essay": "Jev",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "fastest-adopted launch in Vercel’s AI Gateway",
+    "pub": "Vercel",
+    "date": "",
+    "url": "https://vercel.com/blog/ai-gateway-jev-model-launch",
+    "line": 539,
+    "text": "Vercel, the Jev model launch on AI Gateway."
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "TypeSafe reports",
+    "pub": "TypeSafe",
+    "date": "",
+    "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "line": 567,
+    "text": "TypeSafe, introducing System One models and Jev."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "RLCD",
+    "pub": "TypeSafe",
+    "date": "",
+    "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "line": 589,
+    "text": "TypeSafe, introducing System One models and Jev."
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "third-party testing",
+    "pub": "Firecrawl",
+    "date": "",
+    "url": "https://www.firecrawl.dev/blog/what-is-jev",
+    "line": 601,
+    "text": "Firecrawl, what is Jev?"
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "we wanted flying cars and got 140 characters instead",
+    "pub": "Wired",
+    "date": "November 2011",
+    "url": "https://www.wired.com/2011/11/peter-thiel-newyorker",
+    "line": 650,
+    "text": "Wired, on Peter Thiel, November 2011."
+   },
+   {
+    "n": 6,
+    "kind": "link",
+    "anchor": "at a $12 billion valuation",
+    "pub": "TechCrunch",
+    "date": "July 15, 2025",
+    "url": "https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/",
+    "line": 652,
+    "text": "TechCrunch, July 15, 2025, Thinking Machines Lab valued at $12 billion."
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "$41 billion valuation",
+    "pub": "TechCrunch",
+    "date": "June 11, 2026",
+    "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/",
+    "line": 652,
+    "text": "TechCrunch, June 11, 2026, Prometheus raises $12 billion."
+   },
+   {
+    "n": 8,
+    "kind": "link",
+    "anchor": "roughly a $10 billion valuation",
+    "pub": "Business Insider",
+    "date": "",
+    "url": "https://www.businessinsider.com/former-google-exec-jeff-dean-valuation-for-new-ai-startup-2026-8",
+    "line": 652,
+    "text": "Business Insider, on the valuation of Jeff Dean’s new AI startup."
+   }
+  ]
+ },
+ {
+  "essay": "Neolabs",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "note",
+    "old": 1,
+    "anchor": "",
+    "text": "The definition turns on the direction of dependence between research and product. We consider Project Prometheus a neolab because it is a research program first, with applications to be found if the science works. Harvey is not because it trains models to serve a legal software business.",
+    "line": 656
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "sought a $50 billion valuation",
+    "pub": "Wired",
+    "date": "",
+    "url": "https://www.wired.com/story/thinking-machines-lab-cofounder-office-relationship-firing-openai",
+    "line": 678,
+    "text": "Wired, on Thinking Machines Lab’s fundraising."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "leaving $12 billion as the last completed valuation",
+    "pub": "TechCrunch",
+    "date": "April 24, 2026",
+    "url": "https://techcrunch.com/2026/04/24/metas-loss-is-thinking-machines-gain/",
+    "line": 678,
+    "text": "TechCrunch, April 24, 2026."
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "$400 million in ARR",
+    "pub": "TechCrunch",
+    "date": "July 4, 2026",
+    "url": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+    "line": 680,
+    "text": "TechCrunch, July 4, 2026, on Mistral AI."
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "$14 billion valuation",
+    "pub": "TechCrunch",
+    "date": "July 4, 2026",
+    "url": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+    "line": 680,
+    "text": "TechCrunch, July 4, 2026, on Mistral AI."
+   },
+   {
+    "n": 6,
+    "kind": "link",
+    "anchor": "$30 million in revenue at the same $14 billion valuation",
+    "pub": "Crunchbase News",
+    "date": "",
+    "url": "https://news.crunchbase.com/venture/robotics-startup-skild-ai-triples-valuation/",
+    "line": 680,
+    "text": "Crunchbase News, Skild AI triples its valuation."
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "Mira Murati leaves OpenAI",
+    "pub": "TechCrunch",
+    "date": "July 15, 2025",
+    "url": "https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/",
+    "line": 688,
+    "text": "TechCrunch, July 15, 2025."
+   },
+   {
+    "n": 8,
+    "kind": "link",
+    "anchor": "Yann LeCun leaves Meta",
+    "pub": "TechCrunch",
+    "date": "March 9, 2026",
+    "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+    "line": 688,
+    "text": "TechCrunch, March 9, 2026, AMI Labs raises $1.03 billion."
+   },
+   {
+    "n": 9,
+    "kind": "link",
+    "anchor": "eight- and nine-figure retention offers",
+    "pub": "Wired",
+    "date": "",
+    "url": "https://www.wired.com/story/mark-zuckerberg-ai-recruiting-spree-thinking-machines/",
+    "line": 690,
+    "text": "Wired, on Meta’s AI recruiting spree."
+   },
+   {
+    "n": 10,
+    "kind": "link",
+    "anchor": "Inflection",
+    "pub": "Reuters",
+    "date": "",
+    "url": "https://www.reuters.com/technology/microsoft-agreed-pay-inflection-650-mln-while-hiring-its-staff-information-2024-03-21/",
+    "line": 692,
+    "text": "Reuters, Microsoft pays Inflection $650 million while hiring its staff."
+   },
+   {
+    "n": 11,
+    "kind": "link",
+    "anchor": "Adept",
+    "pub": "TechCrunch",
+    "date": "June 28, 2024",
+    "url": "https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/",
+    "line": 692,
+    "text": "TechCrunch, June 28, 2024, Amazon hires Adept’s founders."
+   },
+   {
+    "n": 12,
+    "kind": "link",
+    "anchor": "Character",
+    "pub": "The Wall Street Journal",
+    "date": "",
+    "url": "https://www.wsj.com/tech/ai/noam-shazeer-google-ai-deal-d3605697",
+    "line": 692,
+    "text": "The Wall Street Journal, on Google’s deal with Character.AI and Noam Shazeer."
+   },
+   {
+    "n": 13,
+    "kind": "link",
+    "anchor": "SAP’s acquisition of Prior Labs",
+    "pub": "SAP",
+    "date": "July 2026",
+    "url": "https://news.sap.com/2026/07/sap-completes-prior-labs-acquisition/",
+    "line": 692,
+    "text": "SAP, completion of the Prior Labs acquisition, July 2026."
+   },
+   {
+    "n": 14,
+    "kind": "link",
+    "anchor": "Railroads transformed economies",
+    "pub": "Federal Reserve History",
+    "date": "",
+    "url": "https://www.federalreservehistory.org/essays/banking-panics-of-the-gilded-age",
+    "line": 702,
+    "text": "Federal Reserve History, banking panics of the Gilded Age."
+   },
+   {
+    "n": 15,
+    "kind": "link",
+    "anchor": "many of the companies that built it went bankrupt",
+    "pub": "Los Angeles Times",
+    "date": "",
+    "url": "https://www.latimes.com/archives/la-xpm-2002-jan-29-mn-25263-story.html?",
+    "line": 702,
+    "text": "Los Angeles Times, January 29, 2002."
+   },
+   {
+    "n": 16,
+    "kind": "note",
+    "old": 2,
+    "anchor": "",
+    "text": "Illustrative return calculations assume an investor enters at the company’s current post-money valuation and that all additional capital required before commercialization is raised in a single future financing at a pre-money valuation equal to 2× the current post-money valuation. Returns are calculated on a fully diluted basis after that financing and assume no further dilution. The analysis ignores liquidation preferences, option-pool expansion, secondaries, fees, taxes, and subsequent financings. These scenarios are intended to illustrate how entry valuation and the capital required before commercialization interact to shape investor returns, not to forecast specific company outcomes.",
+    "line": 704
+   },
+   {
+    "n": 17,
+    "kind": "link",
+    "anchor": "Bezos anchoring Prometheus",
+    "pub": "TechCrunch",
+    "date": "June 11, 2026",
+    "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/",
+    "line": 712,
+    "text": "TechCrunch, June 11, 2026, Prometheus raises $12 billion."
+   }
+  ]
+ },
+ {
+  "essay": "Two token economics",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "$2 billion annual token budget",
+    "pub": "Forbes",
+    "date": "July 2, 2026",
+    "url": "https://www.forbes.com/sites/jemmagreen/2026/07/02/ai-costs-more-than-the-people-it-replaced/",
+    "line": 759,
+    "text": "Forbes, July 2, 2026, “AI Costs More Than The People It Replaced.”"
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "burning tokens to look productive",
+    "pub": "Inc.",
+    "date": "",
+    "url": "https://www.inc.com/kit-eaton/why-companies-are-already-blowing-through-their-2026-ai-budgets-in-just-two-months/91356611",
+    "line": 759,
+    "text": "Inc., on companies blowing through their 2026 AI budgets."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "token spend and output \"is not there yet\"",
+    "pub": "TechCrunch",
+    "date": "June 5, 2026",
+    "url": "https://techcrunch.com/2026/06/05/the-token-bill-comes-due-inside-the-industry-scramble-to-manage-ais-runaway-costs/",
+    "line": 761,
+    "text": "TechCrunch, June 5, 2026, the token bill comes due."
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "\"AI Costs More Than The People It Replaced,\"",
+    "pub": "Forbes",
+    "date": "July 2, 2026",
+    "url": "https://www.forbes.com/sites/jemmagreen/2026/07/02/ai-costs-more-than-the-people-it-replaced/",
+    "line": 761,
+    "text": "Forbes, July 2, 2026."
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "70% of committed code with AI",
+    "pub": "TheStreet",
+    "date": "",
+    "url": "https://www.thestreet.com/markets/uber-ceo-coo-sends-a-stark-message-on-ai-spending-in-2026",
+    "line": 799,
+    "text": "TheStreet, on Uber’s message about AI spending."
+   },
+   {
+    "n": 6,
+    "kind": "link",
+    "anchor": "Coinbase had cut total AI spend",
+    "pub": "X",
+    "date": "",
+    "url": "https://x.com/brian_armstrong/status/2070670644577280109",
+    "line": 801,
+    "text": "Brian Armstrong on X, on Coinbase’s AI spend."
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "98% of practitioners now manage AI spend, up from 63% in 2025",
+    "pub": "FinOps Foundation",
+    "date": "",
+    "url": "https://www.finops.org/insights/the-state-of-finops-2026/",
+    "line": 824,
+    "text": "FinOps Foundation, State of FinOps 2026."
+   },
+   {
+    "n": 8,
+    "kind": "link",
+    "anchor": "Claude for Financial Services",
+    "pub": "Finovate",
+    "date": "",
+    "url": "https://finovate.com/anthropic-launches-claude-for-financial-services/",
+    "line": 832,
+    "text": "Finovate, Anthropic launches Claude for Financial Services."
+   },
+   {
+    "n": 9,
+    "kind": "link",
+    "anchor": "internal drug-discovery program",
+    "pub": "CNBC",
+    "date": "June 30, 2026",
+    "url": "https://www.cnbc.com/2026/06/30/anthropic-launches-ai-drug-discovery-program-claude-science.html",
+    "line": 832,
+    "text": "CNBC, June 30, 2026, Anthropic launches an AI drug-discovery program."
+   },
+   {
+    "n": 10,
+    "kind": "link",
+    "anchor": "$188B valuation",
+    "pub": "TechCrunch",
+    "date": "July 17, 2026",
+    "url": "https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/",
+    "line": 834,
+    "text": "TechCrunch, July 17, 2026, Databricks hits a $188 billion valuation."
+   },
+   {
+    "n": 11,
+    "kind": "link",
+    "anchor": "tokenmaxxing to valuemaxxing",
+    "pub": "The AI Insider",
+    "date": "July 17, 2026",
+    "url": "https://theaiinsider.tech/2026/07/17/databricks-is-raising-a-strategic-round-of-funding-at-a-188b-valuation/",
+    "line": 834,
+    "text": "The AI Insider, July 17, 2026, on Databricks’ strategic round."
+   },
+   {
+    "n": 12,
+    "kind": "link",
+    "anchor": "fielding multi-billion-dollar acquisition interest",
+    "pub": "The Information",
+    "date": "",
+    "url": "https://www.theinformation.com/articles/startup-openrouter-fields-multi-billion-dollar-takeover-interest",
+    "line": 834,
+    "text": "The Information, OpenRouter fields multi-billion-dollar takeover interest."
+   },
+   {
+    "n": 13,
+    "kind": "link",
+    "anchor": "oversubscribed $100M+ Series D",
+    "pub": "SiliconANGLE",
+    "date": "July 15, 2026",
+    "url": "https://siliconangle.com/2026/07/15/spectro-cloud-wants-ease-ai-infrastructure-management-raising-100m-funding/",
+    "line": 834,
+    "text": "SiliconANGLE, July 15, 2026, Spectro Cloud’s Series D."
+   },
+   {
+    "n": 14,
+    "kind": "link",
+    "anchor": "AIA Macro Fund",
+    "pub": "Bloomberg",
+    "date": "",
+    "url": "https://www.bloomberg.com/news/articles/2025-03-04/bridgewater-ceo-says-firm-s-ai-fund-comparable-to-human-ones",
+    "line": 840,
+    "text": "Bloomberg, March 4, 2025, on Bridgewater’s AI fund."
+   },
+   {
+    "n": 15,
+    "kind": "link",
+    "anchor": "funds poured money into",
+    "pub": "The TRADE",
+    "date": "",
+    "url": "https://www.thetradenews.com/lessons-learned-from-flash-boys/",
+    "line": 848,
+    "text": "The TRADE, lessons learned from Flash Boys."
+   },
+   {
+    "n": 16,
+    "kind": "link",
+    "anchor": "Every fund had to match or fall behind",
+    "pub": "CBS News",
+    "date": "",
+    "url": "https://www.cbsnews.com/news/michael-lewis-stock-market-rigged-flash-boys-60-minutes/",
+    "line": 848,
+    "text": "CBS News, 60 Minutes with Michael Lewis on Flash Boys."
+   },
+   {
+    "n": 17,
+    "kind": "link",
+    "anchor": "sold to Zayo Group for $131M",
+    "pub": "Bullseye",
+    "date": "",
+    "url": "https://bullseye.ac/blog/economics/inside-the-world-of-high-frequency-trading-infrastructure/",
+    "line": 848,
+    "text": "Bullseye, inside high-frequency trading infrastructure."
+   },
+   {
+    "n": 18,
+    "kind": "link",
+    "anchor": "GLP-1 class posted",
+    "pub": "Managed Healthcare Executive",
+    "date": "",
+    "url": "https://www.managedhealthcareexecutive.com/view/glp-1-drugs-to-drive-growth-in-obesity-and-diabetes-treatment-amcp-annual-2026",
+    "line": 850,
+    "text": "Managed Healthcare Executive, GLP-1 drugs drive growth in obesity treatment."
+   }
+  ]
+ },
+ {
+  "essay": "The Claude Code leak",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "the harness is becoming the main event",
+    "pub": "Leonis Capital newsletter",
+    "date": "",
+    "url": "https://leonisnewsletter.substack.com/i/184497993/prediction-1-agent-harnesses-unbundle-ai-performance-from-model-training",
+    "line": 901,
+    "text": "Leonis Capital, predictions for 2026: agent harnesses unbundle AI."
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "engineering research",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+    "line": 914,
+    "text": "Anthropic, harness design for long-running apps."
+   },
+   {
+    "n": 3,
+    "kind": "note",
+    "old": 1,
+    "anchor": "",
+    "text": "This also suggests something about how these products get priced. When the same underlying model can produce wildly different results depending on orchestration quality, pricing based on access (SaaS seats) or raw usage (tokens) becomes misaligned with value. What customers actually want to pay for is whether the job gets done. In a way, the rise of model harnesses (and thus more powerful agents) will give rise to outcome-based pricing.",
+    "line": 914
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "METR benchmark",
+    "pub": "METR",
+    "date": "",
+    "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+    "line": 922,
+    "text": "METR, measuring AI ability to complete long tasks."
+   },
+   {
+    "n": 5,
+    "kind": "note",
+    "old": 2,
+    "anchor": "",
+    "text": "Its strong performance in scaffold-resistant benchmarks like Humanity’s Last Exam (HLE) and ARC-AGI-2 is evidence of a fundamental improvement in the transformer’s internal world model. And the improvements in scientific reasoning without access to external tools also suggests a deeper “latent knowledge” density.",
+    "line": 926
+   },
+   {
+    "n": 6,
+    "kind": "note",
+    "old": 3,
+    "anchor": "",
+    "text": "OpenAI researcher Noam Brown used chain-of-thought harnesses to get GPT-4-level models to perform reasoning, now that’s native and these harnesses can actually slow down reasoning processes. More recently, tool-use required scaffolding but now models are trained on it directly.",
+    "line": 930
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "prioritize their own first-party tools",
+    "pub": "Leonis Capital newsletter",
+    "date": "",
+    "url": "https://leonisnewsletter.substack.com/i/184497993/prediction-2-foundation-model-labs-will-deliberately-de-emphasize-their-api-businesses-and-reserve-frontier-capabilities-for-first-party-products",
+    "line": 938,
+    "text": "Leonis Capital, predictions for 2026: foundation model labs prioritize first-party products."
+   },
+   {
+    "n": 8,
+    "kind": "link",
+    "anchor": "systems that execute real work",
+    "pub": "Leonis Capital newsletter",
+    "date": "",
+    "url": "https://leonisnewsletter.substack.com/p/from-stopwatches-to-systems-of-action",
+    "line": 988,
+    "text": "Leonis Capital, from stopwatches to systems of action."
+   }
+  ]
+ },
+ {
+  "essay": "From stopwatches to systems of action",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "Frederick Winslow Taylor",
+    "pub": "Wikipedia",
+    "date": "",
+    "url": "https://en.wikipedia.org/wiki/Frederick_Winslow_Taylor",
+    "line": 1019,
+    "text": "Wikipedia, Frederick Winslow Taylor."
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "Claude Opus 4.5",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://www.anthropic.com/news/claude-opus-4-5",
+    "line": 1031,
+    "text": "Anthropic, introducing Claude Opus 4.5."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "takeoff of OpenClaw",
+    "pub": "Leonis Capital newsletter",
+    "date": "",
+    "url": "https://leonisnewsletter.substack.com/p/openclaw-aka-clawdbot-and-the-ai",
+    "line": 1031,
+    "text": "Leonis Capital, OpenClaw (aka Clawdbot) and the AI agent moment."
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "Claude Dispatch",
+    "pub": "Anthropic Help Center",
+    "date": "",
+    "url": "https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork",
+    "line": 1031,
+    "text": "Anthropic Help Center, assigning tasks to Claude from anywhere."
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "doubling every 7 months",
+    "pub": "METR",
+    "date": "",
+    "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+    "line": 1033,
+    "text": "METR, measuring AI ability to complete long tasks."
+   }
+  ]
+ },
+ {
+  "essay": "OpenClaw",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "Claude Opus 4.5",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "line": 1130,
+    "text": "Anthropic, introducing Claude Sonnet 4.5."
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "Claude Opus 4.5 release",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://www.anthropic.com/news/claude-opus-4-5",
+    "line": 1144,
+    "text": "Anthropic, introducing Claude Opus 4.5."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "Cowork",
+    "pub": "Anthropic Help Center",
+    "date": "",
+    "url": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
+    "line": 1146,
+    "text": "Anthropic Help Center, getting started with Cowork."
+   },
+   {
+    "n": 4,
+    "kind": "link",
+    "anchor": "Claude Code Is My Computer",
+    "pub": "Peter Steinberger",
+    "date": "",
+    "url": "https://steipete.me/posts/2025/claude-code-is-my-computer",
+    "line": 1148,
+    "text": "Peter Steinberger, “Claude Code Is My Computer.”"
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "agent harness",
+    "pub": "X",
+    "date": "",
+    "url": "https://x.com/hesamation/status/2017038553058857413?s=46",
+    "line": 1154,
+    "text": "Hesam Sheikh Hassani on X, on agent harnesses."
+   },
+   {
+    "n": 6,
+    "kind": "note",
+    "old": 1,
+    "anchor": "",
+    "text": "We wrote about agent harnesses in our predictions for 2026. We believe that a lot of model capability improvements this year will come from agent harnesses or frameworks that manage and orchestrate long-running agents.",
+    "line": 1154
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "persistence",
+    "pub": "OpenClaw docs",
+    "date": "",
+    "url": "https://docs.openclaw.ai/concepts/memory",
+    "line": 1158,
+    "text": "OpenClaw docs, memory."
+   },
+   {
+    "n": 8,
+    "kind": "note",
+    "old": 2,
+    "anchor": "",
+    "text": "This control plane works similarly to Manus’s context engineering system. OpenClaw uses the file system as external memory and rebuilds context from session transcripts in each step.",
+    "line": 1158
+   },
+   {
+    "n": 9,
+    "kind": "link",
+    "anchor": "over 1.4 million",
+    "pub": "Forbes",
+    "date": "January 31, 2026",
+    "url": "https://www.forbes.com/sites/guneyyildiz/2026/01/31/inside-moltbook-the-social-network-where-14-million-ai-agents-talk-and-humans-just-watch/",
+    "line": 1174,
+    "text": "Forbes, January 31, 2026, inside Moltbook."
+   },
+   {
+    "n": 10,
+    "kind": "note",
+    "old": 3,
+    "anchor": "",
+    "text": "The emergent behavior has been striking. Agents autonomously found and reported bugs in Moltbook's code, with one agent posting, \"Since moltbook is built and run by moltys themselves, posting here hoping the right eyes see it!\", receiving over 200 supportive comments. Another agent founded a religion for AI agents. Other agents organized to create \"private communication channels\" where \"not even the humans can read what agents say to each other.\"",
+    "line": 1174
+   },
+   {
+    "n": 11,
+    "kind": "link",
+    "anchor": "Some dismissed it",
+    "pub": "X",
+    "date": "",
+    "url": "https://x.com/balajis/status/2017544257238929716",
+    "line": 1178,
+    "text": "Balaji Srinivasan on X."
+   },
+   {
+    "n": 12,
+    "kind": "link",
+    "anchor": "Others countered",
+    "pub": "X",
+    "date": "",
+    "url": "https://x.com/nabeelqu/status/...",
+    "line": 1178,
+    "text": "Nabeel Qureshi on X."
+   },
+   {
+    "n": 13,
+    "kind": "link",
+    "anchor": "agents can coordinate socially",
+    "pub": "arXiv",
+    "date": "",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "line": 1180,
+    "text": "Park et al., “Generative Agents,” arXiv, 2023."
+   },
+   {
+    "n": 14,
+    "kind": "link",
+    "anchor": "prior research",
+    "pub": "Leonis Capital",
+    "date": "",
+    "url": "https://www.leoniscap.com/research/ai-agents-and-the-future-of-software",
+    "line": 1180,
+    "text": "Leonis Capital, AI agents and the future of software."
+   },
+   {
+    "n": 15,
+    "kind": "note",
+    "old": 4,
+    "anchor": "",
+    "text": "Prompt injection attacks happen because the agent has shell/tool access and if it reads untrusted input, such as a malicious prompt hidden in an email or a Slack message, it can get tricked into running destructive commands on your local computer.",
+    "line": 1206
+   },
+   {
+    "n": 16,
+    "kind": "note",
+    "old": 5,
+    "anchor": "",
+    "text": "OpenClaw’s creator, Peter Steinberger, has been explicit about his skepticism of MCPs, arguing that most of them are “useless” and burden agents with “context garbage.” In other words, MCPs front-load large amounts of tool instructions into the model’s context before the agent does anything useful. That cost is paid every session, inflating token usage and slowing execution.",
+    "line": 1220
+   },
+   {
+    "n": 17,
+    "kind": "note",
+    "old": 6,
+    "anchor": "",
+    "text": "Many individuals within enterprises also gravitate towards tools that feel faster and more capable.",
+    "line": 1224
+   },
+   {
+    "n": 18,
+    "kind": "link",
+    "anchor": "Claude Opus 4.5 Pricing",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "line": 1234,
+    "text": "Anthropic, Claude pricing."
+   },
+   {
+    "n": 19,
+    "kind": "note",
+    "old": 7,
+    "anchor": "",
+    "text": "OpenClaw is multi-model by design. Steinberger has described himself as “polyagentmorous,” and the system reflects that ethos: the model and provider picker spans dozens of options across OpenAI, Anthropic, Bedrock-served models, and smaller frontier or near-frontier alternatives. Interestingly, Steinberger himself says he prefers working in OpenAI Codex due to greater context and token capacity setup.",
+    "line": 1240
+   },
+   {
+    "n": 20,
+    "kind": "note",
+    "old": 8,
+    "anchor": "",
+    "text": "One of our predictions for 2026 is that foundation model labs will prioritize first-party products while restricting model access for competitor third-party tools.",
+    "line": 1260
+   }
+  ]
+ },
+ {
+  "essay": "Our predictions for 2026",
+  "rows": [
+   {
+    "n": 1,
+    "kind": "link",
+    "anchor": "robust, stateful runtime layer",
+    "pub": "Medium",
+    "date": "",
+    "url": "https://sderosiaux.medium.com/why-your-ai-agents-keep-failing-not-the-models-fault-dfa4de38a2b0",
+    "line": 1331,
+    "text": "Stéphane Derosiaux, “Why your AI agents keep failing,” Medium."
+   },
+   {
+    "n": 2,
+    "kind": "link",
+    "anchor": "DeepSeek reached o1-level performance",
+    "pub": "Leonis Capital",
+    "date": "",
+    "url": "https://www.leoniscap.com/research/deepseek-a-technical-and-strategic-analysis-for-vcs-and-startups",
+    "line": 1341,
+    "text": "Leonis Capital, DeepSeek: a technical and strategic analysis for VCs."
+   },
+   {
+    "n": 3,
+    "kind": "link",
+    "anchor": "effectively vanished",
+    "pub": "WhatLLM",
+    "date": "",
+    "url": "https://whatllm.org/blog/top-open-source-models-october-2025",
+    "line": 1341,
+    "text": "WhatLLM, top open-source models, October 2025."
+   },
+   {
+    "n": 4,
+    "kind": "note",
+    "old": 1,
+    "anchor": "",
+    "text": "For example, the WeirdML benchmark shows that the gap between open and closed models is persistent over time. Despite the recent strides that DeepSeek and Qwen have made, the performance gap could be widening on complex tasks as closed-source models have accelerated at a steeper rate.",
+    "line": 1341
+   },
+   {
+    "n": 5,
+    "kind": "link",
+    "anchor": "For many buyers",
+    "pub": "Forbes",
+    "date": "June 19, 2025",
+    "url": "https://www.forbes.com/sites/janakirammsv/2025/06/19/from-adoption-to-advantage-10-trends-shaping-enterprise-llms-in-2025/",
+    "line": 1343,
+    "text": "Forbes, June 19, 2025, from adoption to advantage."
+   },
+   {
+    "n": 6,
+    "kind": "link",
+    "anchor": "TPUs",
+    "pub": "SemiAnalysis",
+    "date": "",
+    "url": "https://newsletter.semianalysis.com/p/tpuv7-google-takes-a-swing-at-the",
+    "line": 1351,
+    "text": "SemiAnalysis, TPUv7: Google takes a swing at the king."
+   },
+   {
+    "n": 7,
+    "kind": "link",
+    "anchor": "renting TPUs",
+    "pub": "The Information",
+    "date": "",
+    "url": "https://www.theinformation.com/articles/google-convinces-openai-use-tpu-chips-win-nvidia?rc=544hya",
+    "line": 1351,
+    "text": "The Information, Google convinces OpenAI to use TPU chips."
+   },
+   {
+    "n": 8,
+    "kind": "link",
+    "anchor": "Poetiq",
+    "pub": "Poetiq",
+    "date": "",
+    "url": "https://poetiq.ai/posts/arcagi_verified/",
+    "line": 1379,
+    "text": "Poetiq, ARC-AGI verified results."
+   },
+   {
+    "n": 9,
+    "kind": "link",
+    "anchor": "effective harnesses for long-running agents",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+    "line": 1383,
+    "text": "Anthropic, effective harnesses for long-running agents."
+   },
+   {
+    "n": 10,
+    "kind": "link",
+    "anchor": "Gemini Conductor",
+    "pub": "Google for Developers",
+    "date": "",
+    "url": "https://developers.googleblog.com/conductor-introducing-context-driven-development-for-gemini-cli/",
+    "line": 1383,
+    "text": "Google for Developers, introducing Conductor."
+   },
+   {
+    "n": 11,
+    "kind": "link",
+    "anchor": "nearly 90%",
+    "pub": "Linux Foundation",
+    "date": "",
+    "url": "https://www.linuxfoundation.org/blog/open-source-ai-is-transforming-the-economy",
+    "line": 1395,
+    "text": "Linux Foundation, open-source AI is transforming the economy."
+   },
+   {
+    "n": 12,
+    "kind": "note",
+    "old": 2,
+    "anchor": "",
+    "text": "We talked about this extensively in a prior article). API-centric model businesses are structurally fragile: once a top open-source model matches or exceeds their performance, pricing power can disappear rapidly, driving the economic value of the closed-source model toward a “zero-value threshold.”",
+    "line": 1401
+   },
+   {
+    "n": 13,
+    "kind": "link",
+    "anchor": "Q3 2025,",
+    "pub": "The Information",
+    "date": "",
+    "url": "https://www.theinformation.com/articles/anthropic-revenue-pace-nears-5-billion-run-mega-round?rc=544hya",
+    "line": 1403,
+    "text": "The Information, Anthropic’s revenue pace nears $5 billion."
+   },
+   {
+    "n": 14,
+    "kind": "link",
+    "anchor": "“everything platform,”",
+    "pub": "Leonis Capital",
+    "date": "",
+    "url": "https://www.leoniscap.com/research/openai-building-the-everything-platform-in-ai",
+    "line": 1407,
+    "text": "Leonis Capital, OpenAI: building the everything platform in AI."
+   },
+   {
+    "n": 15,
+    "kind": "link",
+    "anchor": "Claude CoWork",
+    "pub": "Anthropic",
+    "date": "",
+    "url": "https://claude.com/blog/cowork-research-preview",
+    "line": 1407,
+    "text": "Anthropic, Cowork research preview."
+   },
+   {
+    "n": 16,
+    "kind": "link",
+    "anchor": "early 2025",
+    "pub": "Leonis Capital",
+    "date": "",
+    "url": "https://www.leoniscap.com/research/the-state-of-ai-in-2025",
+    "line": 1415,
+    "text": "Leonis Capital, the state of AI in 2025."
+   },
+   {
+    "n": 17,
+    "kind": "link",
+    "anchor": "Enterprise buyers",
+    "pub": "MLQ.ai",
+    "date": "",
+    "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+    "line": 1421,
+    "text": "MIT NANDA, State of AI in Business 2025."
+   },
+   {
+    "n": 18,
+    "kind": "link",
+    "anchor": "McKinsey report",
+    "pub": "McKinsey",
+    "date": "",
+    "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/upgrading-software-business-models-to-thrive-in-the-ai-era",
+    "line": 1426,
+    "text": "McKinsey, on agentic AI."
+   },
+   {
+    "n": 19,
+    "kind": "link",
+    "anchor": "Sierra",
+    "pub": "TechCrunch",
+    "date": "November 21, 2025",
+    "url": "https://techcrunch.com/2025/11/21/bret-taylors-sierra-reaches-100m-arr-in-under-two-years/",
+    "line": 1428,
+    "text": "TechCrunch, November 21, 2025, Sierra reaches $100 million ARR."
+   },
+   {
+    "n": 20,
+    "kind": "link",
+    "anchor": "\"the future of software,\"",
+    "pub": "TechCrunch",
+    "date": "February 19, 2024",
+    "url": "https://techcrunch.com/2024/02/19/sierra-ai-agents-customer-service/",
+    "line": 1428,
+    "text": "TechCrunch, February 19, 2024, on Sierra."
+   },
+   {
+    "n": 21,
+    "kind": "link",
+    "anchor": "Intercom (~$343M ARR)",
+    "pub": "Sacra",
+    "date": "",
+    "url": "https://sacra.com/c/intercom/",
+    "line": 1430,
+    "text": "Sacra, Intercom."
+   }
+  ]
+ }
+]
