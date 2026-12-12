@@ -1,0 +1,469 @@
+[
+ {
+  "n": 1,
+  "text": "Figures are each company’s latest dated, non-forecast figure as of October 1, 2026, and none is audited. How we built the list, and where the data is weaker, is in About This Report at the end.",
+  "links": []
+ },
+ {
+  "n": 2,
+  "text": "Leonis Capital, The Leonis AI 100, 2025: markets break out in sequence.",
+  "links": [
+   [
+    "The Leonis AI 100",
+    "https://www.leoniscap.com/research/the-leonis-ai-100#insight-7-markets-break-out-in-sequence"
+   ]
+  ]
+ },
+ {
+  "n": 3,
+  "text": "Reported figures include a mix of ARR, annualized run rates, and third-party revenue estimates.",
+  "links": []
+ },
+ {
+  "n": 4,
+  "text": "Forbes, June 8, 2026, citing an unnamed source.",
+  "links": [
+   [
+    "Forbes",
+    "https://www.forbes.com/sites/richardnieva/2026/06/08/cursor-4-billion-annualized-revenue/"
+   ]
+  ]
+ },
+ {
+  "n": 5,
+  "text": "Fireworks AI, Series D announcement.",
+  "links": [
+   [
+    "Fireworks AI",
+    "https://fireworks.ai/blog/series-d-announcement"
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "text": "ElevenLabs, $500m ARR announcement.",
+  "links": [
+   [
+    "ElevenLabs",
+    "https://elevenlabs.io/blog/500m-arr-and-new-investors"
+   ]
+  ]
+ },
+ {
+  "n": 7,
+  "text": "Glean, $300m ARR announcement.",
+  "links": [
+   [
+    "Glean",
+    "https://www.glean.com/press/glean-surpasses-300m-arr-unrivaled-enterprise-context-fuels-ai-adoption"
+   ]
+  ]
+ },
+ {
+  "n": 8,
+  "text": "ARR Club, Viktor at $50m in seven months.",
+  "links": [
+   [
+    "ARR Club",
+    "https://www.arr.club/getviktor/viktor-arr-hit-50m-in-just-7-months"
+   ]
+  ]
+ },
+ {
+  "n": 9,
+  "text": "Leonis Capital is an investor in Viktor.",
+  "links": []
+ },
+ {
+  "n": 10,
+  "text": "Median revenue is calculated from the 64 companies with available revenue figures in the 2026 AI 100 and 89 in 2025.",
+  "links": []
+ },
+ {
+  "n": 11,
+  "text": "While fewer companies disclosing revenue this year might overstate the magnitude of the shift, the direction of the revenue shift is clear.",
+  "links": []
+ },
+ {
+  "n": 12,
+  "text": "Standard Metrics, Private Market Report, 2025 year in review.",
+  "links": [
+   [
+    "Standard Metrics",
+    "https://standardmetrics.io/reports-and-white-papers/standard-metrics-private-market-report-2025-year-in-review/"
+   ]
+  ]
+ },
+ {
+  "n": 13,
+  "text": "Bessemer Venture Partners, The State of AI 2025.",
+  "links": [
+   [
+    "Bessemer Venture Partners",
+    "https://www.bvp.com/atlas/the-state-of-ai-2025"
+   ]
+  ]
+ },
+ {
+  "n": 14,
+  "text": "TechCrunch, September 2, 2026.",
+  "links": [
+   [
+    "TechCrunch",
+    "https://techcrunch.com/2026/09/02/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months/"
+   ]
+  ]
+ },
+ {
+  "n": 15,
+  "text": "TechCrunch, July 8, 2026.",
+  "links": [
+   [
+    "TechCrunch",
+    "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/"
+   ]
+  ]
+ },
+ {
+  "n": 16,
+  "text": "Several suppliers sell both. Fireworks, Modal, Baseten and Together AI also run fine-tuning and reinforcement-learning work for customers, and Prime Intellect also sells inference. We classify each company by the source of most of its revenue: inference and compute for the first four, training infrastructure for Prime Intellect.",
+  "links": []
+ },
+ {
+  "n": 17,
+  "text": "Forbes, April 9, 2026.",
+  "links": [
+   [
+    "Forbes",
+    "https://www.forbes.com/sites/annatong/2026/04/09/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/"
+   ]
+  ]
+ },
+ {
+  "n": 18,
+  "text": "TechCrunch, June 29, 2026.",
+  "links": [
+   [
+    "TechCrunch",
+    "https://techcrunch.com/2026/06/29/arena-the-ai-leaderboard-everyone-uses-is-now-a-100m-business/"
+   ]
+  ]
+ },
+ {
+  "n": 19,
+  "text": "AfterQuery’s timeline starts at inception; Arena’s starts at enterprise launch. Arena’s CEO explicitly describes its figure as annualized consumption rather than revenue under contract.",
+  "links": []
+ },
+ {
+  "n": 20,
+  "text": "Modal, Series C announcement.",
+  "links": [
+   [
+    "Modal",
+    "https://modal.com/blog/modal-series-c"
+   ]
+  ]
+ },
+ {
+  "n": 21,
+  "text": "Fireworks AI, Series D announcement.",
+  "links": [
+   [
+    "Fireworks AI",
+    "https://fireworks.ai/blog/series-d-announcement"
+   ]
+  ]
+ },
+ {
+  "n": 22,
+  "text": "TechCrunch, August 20, 2026.",
+  "links": [
+   [
+    "TechCrunch",
+    "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/"
+   ]
+  ]
+ },
+ {
+  "n": 23,
+  "text": "The Information, Mercor at $2 billion gross annualized revenue.",
+  "links": [
+   [
+    "The Information",
+    "https://www.theinformation.com/briefings/exclusive-mercor-hit-2-billion-gross-annualized-revenue/"
+   ]
+  ]
+ },
+ {
+  "n": 24,
+  "text": "State of AI Report, 2026.",
+  "links": [
+   [
+    "State of AI Report",
+    "https://www.stateof.ai/"
+   ]
+  ]
+ },
+ {
+  "n": 25,
+  "text": "Epoch AI, AI chip users explorer.",
+  "links": [
+   [
+    "Epoch AI",
+    "https://epoch.ai/latest/introducing-the-ai-chip-users-explorer"
+   ]
+  ]
+ },
+ {
+  "n": 26,
+  "text": "The Information, on Mercor’s revenue concentration.",
+  "links": [
+   [
+    "The Information",
+    "https://www.theinformation.com/articles/mercors-fast-growth-relies-biggest-ai-companies-documents-show"
+   ]
+  ]
+ },
+ {
+  "n": 27,
+  "text": "Leonis Capital, The Leonis AI 100, 2025: markets break out in sequence.",
+  "links": [
+   [
+    "The Leonis AI 100",
+    "https://www.leoniscap.com/research/the-leonis-ai-100#insight-7-markets-break-out-in-sequence"
+   ]
+  ]
+ },
+ {
+  "n": 28,
+  "text": "Leonis Capital, From stopwatches to systems of action.",
+  "links": [
+   [
+    "From stopwatches to systems of action",
+    "https://www.leoniscap.com/research/from-stopwatches-to-systems-of-action-the-new-factories-of-the-ai-age"
+   ]
+  ]
+ },
+ {
+  "n": 29,
+  "text": "The 28 are the companies in five core verticals: healthcare, legal, financial services, industry operations and industrial. The 40 also count function-led verticals such as customer service and sales.",
+  "links": []
+ },
+ {
+  "n": 30,
+  "text": "NYC Economic Development Corporation, Why NYC and AI NYC.",
+  "links": [
+   [
+    "Why NYC",
+    "https://edc.nyc/why-nyc"
+   ],
+   [
+    "AI NYC",
+    "https://edc.nyc/ai-nyc"
+   ]
+  ]
+ },
+ {
+  "n": 31,
+  "text": "Leonis Capital, The Leonis AI 100, 2025: smaller and flatter teams.",
+  "links": [
+   [
+    "The Leonis AI 100",
+    "https://www.leoniscap.com/research/the-leonis-ai-100#insight-3-smaller-and-flatter-teams-huge-output"
+   ]
+  ]
+ },
+ {
+  "n": 32,
+  "text": "Andreessen Horowitz, The Top 100 Gen AI Consumer Apps.",
+  "links": [
+   [
+    "Andreessen Horowitz",
+    "https://a16z.com/100-gen-ai-apps-7/"
+   ]
+  ]
+ },
+ {
+  "n": 33,
+  "text": "Financial Times, interview with Chris Pedregal.",
+  "links": [
+   [
+    "Financial Times",
+    "https://www.ft.com/content/e2d697ec-1f8e-450d-8492-cf396ad01ad2"
+   ]
+  ]
+ },
+ {
+  "n": 34,
+  "text": "The Frontier with Brendan Foody, interview with Gabe Pereyra.",
+  "links": [
+   [
+    "The Frontier with Brendan Foody",
+    "https://www.youtube.com/watch?v=9KjE2GRwgyM"
+   ]
+  ]
+ },
+ {
+  "n": 35,
+  "text": "The comparison covers companies with disclosed revenue figures among the 92 software companies in the 2026 AI 100, including 49 classified as usage-based and 9 as not usage-based, using Sacra’s pricing classification. Figures mix ARR, annualized run rates, and third-party estimates.",
+  "links": []
+ },
+ {
+  "n": 36,
+  "text": "Leonis Capital, Our predictions for 2026.",
+  "links": [
+   [
+    "Our predictions for 2026",
+    "https://www.leoniscap.com/research/our-predictions-for-2026"
+   ]
+  ]
+ },
+ {
+  "n": 37,
+  "text": "Sacra on Sierra, Decagon pricing, Parloa pricing.",
+  "links": [
+   [
+    "Sacra on Sierra",
+    "https://sacra.com/c/sierra/"
+   ],
+   [
+    "Decagon pricing",
+    "https://decagon.ai/blog/pricing-ai-agents"
+   ],
+   [
+    "Parloa pricing",
+    "https://www.parloa.com/platform/pricing/"
+   ]
+  ]
+ },
+ {
+  "n": 38,
+  "text": "We respect the work of foundation model labs, but including them in the data would distort the insights as funding amounts, team size, and ARR growth at foundation model companies are drastically different than AI applications. Although foundation models like ChatGPT are also popular consumer apps and compete directly with application startups, we believe that model labs are in a category of their own.",
+  "links": []
+ },
+ {
+  "n": 39,
+  "text": "We want to focus on tracking investors who identified the AI 100 companies early on and supported them in their initial growth. Our data is only based on publicly available information, thus, we likely have omitted some investors.",
+  "links": []
+ },
+ {
+  "n": 40,
+  "text": "This is based on a combination of news or PR announcements and revenue estimates from sources like ARR Club, Sacra, and Latka. There will likely be inaccuracies given that many data points come from estimates.",
+  "links": []
+ },
+ {
+  "n": 41,
+  "text": "We categorized the companies’ GTM motion into four buckets: 1) product-led growth, growth driven by word-of-mouth and using the product itself as the driver of customer acquisition; 2) sales-led growth, which is driven by top-down enterprise sales; 3) marketing-led growth; and 4) community-led growth.",
+  "links": []
+ },
+ {
+  "n": 42,
+  "text": "Hadrius, Series A announcement.",
+  "links": [
+   [
+    "Hadrius",
+    "https://www.hadrius.com/insights/series-a"
+   ]
+  ]
+ },
+ {
+  "n": 43,
+  "text": "Adaptive Security, Series B announcement.",
+  "links": [
+   [
+    "Adaptive Security",
+    "https://www.adaptivesecurity.com/blog/adaptive-raises-series-b"
+   ]
+  ]
+ },
+ {
+  "n": 44,
+  "text": "PhysicsX, Series C announcement.",
+  "links": [
+   [
+    "PhysicsX",
+    "https://www.physicsx.ai/newsroom/physicsx-announces-300m-series-c-to-accelerate-physics-ai-for-industrial-engineering"
+   ]
+  ]
+ },
+ {
+  "n": 45,
+  "text": "Third-party estimates mostly from Sacra; trackers such as ARR Club.",
+  "links": [
+   [
+    "Sacra",
+    "https://sacra.com/"
+   ],
+   [
+    "ARR Club",
+    "https://www.arr.club/"
+   ]
+  ]
+ },
+ {
+  "n": 46,
+  "text": "Forbes, June 8, 2026, citing an unnamed source.",
+  "links": [
+   [
+    "Forbes",
+    "https://www.forbes.com/sites/richardnieva/2026/06/08/cursor-4-billion-annualized-revenue/"
+   ]
+  ]
+ },
+ {
+  "n": 47,
+  "text": "ARR Club, Harvey at $400m ARR.",
+  "links": [
+   [
+    "ARR Club",
+    "https://www.arr.club/harvey/harvey-arr-hit-400m-serving-3000-customers-with-550m-raised-at-15-5b-valuation"
+   ]
+  ]
+ },
+ {
+  "n": 48,
+  "text": "Sacra estimates for Baseten, Replit, Lovable and Sierra.",
+  "links": [
+   [
+    "Baseten",
+    "https://sacra.com/c/baseten/"
+   ],
+   [
+    "Replit",
+    "https://sacra.com/c/replit/"
+   ],
+   [
+    "Lovable",
+    "https://sacra.com/c/lovable/"
+   ],
+   [
+    "Sierra",
+    "https://sacra.com/c/sierra/"
+   ]
+  ]
+ },
+ {
+  "n": 49,
+  "text": "Sacra on Mercor; TechCrunch on micro1.",
+  "links": [
+   [
+    "Sacra on Mercor",
+    "https://sacra.com/c/mercor/"
+   ],
+   [
+    "TechCrunch on micro1",
+    "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/"
+   ]
+  ]
+ },
+ {
+  "n": 50,
+  "text": "The Leonis AI 100 dataset on Airtable.",
+  "links": [
+   [
+    "The Leonis AI 100 dataset",
+    "https://airtable.com/appqCJua4qc5zewOh/shrg7ZvoJoakmmjTe"
+   ]
+  ]
+ }
+]
