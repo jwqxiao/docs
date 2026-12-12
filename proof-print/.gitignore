@@ -13,3 +13,7 @@ supers/*.html
 supers/_n.html
 supers/nn/
 lists/*.png
+pullquote/*.png
+pullquote/*.webp
+pullquote/*.ttf
+pullquote/_q.html
