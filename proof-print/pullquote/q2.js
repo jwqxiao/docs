@@ -1,7 +1,7 @@
 // node q2.js design top left width out.png -> prints height
 const {chromium}=require('playwright');const fs=require('fs');
 const [d,top,left,width,out]=process.argv.slice(2);
-const T='Usage pricing becomes the transmission mechanism of the AI economy.';
+const T=process.env.QT||'Usage pricing becomes the transmission mechanism of the AI economy.';
 const html={
  d1:`<div class="q d1" style="top:${top}px;left:${left}px;width:${width}px"><span class="hang">“</span>${T}”</div>`,
  d2:`<div class="q d2" style="top:${top}px;left:${+left+24}px;width:${width-48}px">“${T}”</div>`,
