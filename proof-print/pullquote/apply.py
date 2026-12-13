@@ -75,7 +75,7 @@ def _at(strip,y,clip=None,dx=0):
     c=Image.new('RGB',(1224,1584),'white')
     if clip is not None and y+strip.height>clip: strip=strip.crop((0,0,1224,clip-y))
     c.paste(strip,(dx,y)); return c
-def tl(n,v): return 361 if n%2==0 else (401 if v=='pdf' else 128)
+def tl(n,v): return 361 if n%2==0 else (401 if v=='pdf' else 129)  # odd print text sits 272px left of odd PDF text
 def crop(im,y0,y1): return im.crop((0,max(0,y0),1224,min(im.height,y1)))
 if __name__=='__main__':
     for v in ('pdf','print'):
