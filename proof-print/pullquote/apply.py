@@ -2,7 +2,10 @@ import subprocess, os, math
 from PIL import Image, ImageChops
 import numpy as np
 R='/home/user/docs/proof-print/'
-Q={'Q4':'The next phase is therefore not less enterprise AI adoption, but a shift from access to allocation.',
+Q={'C81':'Open source is a bigger near‑term problem for the closed frontier labs than the discourse admits.',
+   'A102':'Replacing a System of Record is painful. Replacing a System of Action is organizational amnesia.',
+   'B119':'Winners reintroduce constraints without killing the magic.',
+   'Q4':'The next phase is therefore not less enterprise AI adoption, but a shift from access to allocation.',
    'Q5':'The leak is simultaneously deflationary and inflationary for startup capital.',
    'Q7':'In systems of action, work will be broken into inputs the AI can process, outputs it can evaluate, and decisions it can learn from.',
    'Q8':'Once agentic workloads become real, platform owners will reassert control to capture value.'}
@@ -30,7 +33,7 @@ def content(img):
     a=np.asarray(img.convert('L'))
     cl=clusters(a); return cl
 def S_of(h): return math.ceil((2*h+72)/32)*32
-def build(chain,v,mode,key,anchor=None,pitch=None):
+def build(chain,v,mode,key,anchor=None,pitch=None,sadj=0):
     """chain: list of page numbers. mode 'after': quote after the cluster whose top==anchor on chain[0];
        mode 'top': quote at top of chain[0]. pitch: dict break-index -> px between carried last line and next page first line."""
     pages=[load(n,v) for n in chain]
@@ -39,9 +42,9 @@ def build(chain,v,mode,key,anchor=None,pitch=None):
     # strips: list of (img_strip, top_rel) items laid out as a stream for page 0
     p0=pages[0]; cl=content(p0)
     if mode=='after':
-        i=[k for k,(s,e) in enumerate(cl) if abs(s-anchor)<=6][0]
+        i=[k for k,(s,e) in enumerate(cl) if abs(s-anchor)<=12][0]
         qtop=cl[i][0]+64
-        qimg,h=quote(key,qtop/2,lp); S=S_of(h)
+        qimg,h=quote(key,qtop/2,lp); S=S_of(h)+sadj
         split=cl[i][1]+8
     else:
         qimg,h=quote(key,55,lp); S=S_of(h)-32; qtop=110; split=B0
@@ -76,7 +79,6 @@ def tl(n,v): return 361 if n%2==0 else (401 if v=='pdf' else 128)
 def crop(im,y0,y1): return im.crop((0,max(0,y0),1224,min(im.height,y1)))
 if __name__=='__main__':
     for v in ('pdf','print'):
-        print(v,'Q4',build([80,81,82],v,'after','Q4',anchor=1183,pitch={1:48,2:48})[1:])
-        print(v,'Q5',build([93,94,95],v,'after','Q5',anchor=1120,pitch={1:48,2:48})[1:])
-        print(v,'Q7',build([103,104],v,'top','Q7',pitch={1:48})[1:])
-        print(v,'Q8',build([119],v,'top','Q8')[1:])
+        print(v,'C81',build([81,82],v,'after','C81',anchor=776,pitch={1:48})[1:])
+        print(v,'A102',build([102,103,104],v,'after','A102',anchor=296,pitch={1:48,2:48},sadj=-32)[1:])
+        print(v,'B119',build([119],v,'after','B119',anchor=360)[1:])
